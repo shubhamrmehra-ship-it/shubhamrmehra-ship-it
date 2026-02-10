@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Pop-up Assistant",
+  "description": "A sleek, responsive floating chatbot powered by Google Gemini, featuring markdown support, real-time streaming responses, and a modern glassmorphism UI.",
+  "requestFramePermissions": []
+}
